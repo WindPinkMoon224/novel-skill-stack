@@ -1,0 +1,67 @@
+{
+  "$schema": "character-card-v1",
+  "id": "char-001",
+  "name": "陈默",
+  "aliases": ["老陈", "陈队"],
+  "role": "protagonist",
+  "role_note": "protagonist | antagonist | ally | foil | mentor | minor",
+  "first_appearance": "chapter-001",
+  "status": "alive",
+  "status_note": "alive | dead | missing | sealed | unknown",
+
+  "surface": {
+    "age": 34,
+    "gender": "male",
+    "height_cm": 178,
+    "build": "偏瘦，肩背有旧伤导致的轻微歪斜",
+    "face": "左眼下方一道三厘米旧疤，下颌线硬",
+    "eyes": "深褐，看人时习惯盯住对方眉心而不是眼睛",
+    "voice": "低，语速慢，句尾常往下压",
+    "signature_detail": "右手小指第一节是歪的，握笔时看得见",
+    "costume": ["洗到发白的深灰夹克", "左手腕一道旧表带的痕迹"]
+  },
+
+  "inner": {
+    "want": "查清父亲当年的案子",
+    "need": "承认自己一直在用工作逃避和女儿的关系",
+    "fear": "变成父亲那样的人",
+    "flaw": "把所有人当成线索",
+    "core_belief": "只有真相能还人清白",
+    "secret": "他十七岁那年亲手销毁过一份对父亲不利的证词"
+  },
+
+  "behavior": {
+    "speech_pattern": "短句，反问句多，几乎不用感叹词",
+    "verbal_tics": ["嗯", "说清楚点"],
+    "forbidden_speech": ["解释自己为什么这么做", "说大段感情话"],
+    "body_tics": ["思考时用拇指摩挲小指歪掉的那节", "烦躁时把烟盒在桌上立起来又放倒"],
+    "under_pressure": "会突然变得非常有礼貌",
+    "when_lying": "重复对方最后一句话里的一个词"
+  },
+
+  "relations": [
+    { "target": "char-002", "type": "superior", "attitude": "表面服从，暗地防备", "unspoken": "怀疑对方知道父亲案子的内情" },
+    { "target": "char-003", "type": "daughter", "attitude": "想补偿又不会靠近", "unspoken": "怕女儿看穿自己的懦弱" }
+  ],
+
+  "knowledge": {
+    "knows": ["父亲案子卷宗 3 号柜的位置", "局长三年前调动的时间点"],
+    "does_not_know": ["局长是替谁在压这件事", "女儿已经私下接触过证人"],
+    "reader_knows_but_he_does_not": ["那份证词还有第二份副本"]
+  },
+
+  "arc": {
+    "start": "只为查案活着，把亲人当阻力",
+    "midpoint_turn": "发现销毁证词的人是自己，案子开始指向自我",
+    "end_target": "选择公开真相并承担后果"
+  },
+
+  "continuity": {
+    "current_location": "chapter-004 结束时在城南旧档案馆",
+    "held_items": ["档案袋（空）", "父亲的旧手表"],
+    "physical_state": "左肋有淤青，行动略受限",
+    "last_updated_chapter": "chapter-004"
+  },
+
+  "notes": "口癖和 body_tics 是全章一致性的锚点，任何章节不得漂移。"
+}

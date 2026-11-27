@@ -1,0 +1,81 @@
+{
+  "$schema": "scene-unit-v1",
+  "chapter": 4,
+  "scene_id": "c004-s03",
+  "order": 3,
+
+  "setting": {
+    "interior_exterior": "interior",
+    "interior_exterior_note": "interior | exterior",
+    "location": "局长办公室",
+    "time_of_day": "night",
+    "time_note": "dawn | morning | noon | afternoon | dusk | night | late_night",
+    "weather": "雨，窗上有水痕",
+    "light": "只有桌上台灯，人物半张脸在暗处",
+    "props": ["档案袋", "搪瓷杯", "立着的烟盒"]
+  },
+
+  "cast": [
+    { "id": "char-001", "name": "陈默", "enters_at": "start", "exits_at": "end" },
+    { "id": "char-002", "name": "局长", "enters_at": "start", "exits_at": "end" }
+  ],
+
+  "shot_hint": {
+    "opening": "中景，两人隔桌对坐",
+    "dialogue": "近景交错，说话人给正脸",
+    "emphasis": "档案袋推到桌沿时切特写",
+    "closing": "过肩，看向未关的门"
+  },
+
+  "beats": [
+    {
+      "type": "action",
+      "text": "陈默把档案袋推向桌沿。",
+      "shot": "中景"
+    },
+    {
+      "type": "action",
+      "text": "局长的手停在半空。",
+      "shot": "特写 · 手"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "char-001",
+      "line": "这份东西，昨天还不在我抽屉里。",
+      "emotion": "压低声音",
+      "delivery": "视线不抬",
+      "shot": "近景"
+    },
+    {
+      "type": "action",
+      "text": "局长沉默三秒，手指在桌面上敲了两下。",
+      "shot": "特写 · 手指"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "char-002",
+      "line": "谁给你的。",
+      "emotion": "平静",
+      "delivery": "把搪瓷杯转了半圈",
+      "shot": "近景"
+    }
+  ],
+
+  "voice_over": [],
+
+  "end_state": {
+    "location": "局长办公室",
+    "who_present": ["char-001", "char-002"],
+    "unresolved": "局长尚未答复；门未关，门外有人",
+    "props_changed": ["档案袋仍在桌沿，未开封"],
+    "physical_changes": []
+  },
+
+  "quality_gate": {
+    "max_line_chars": 40,
+    "max_sentence_chars": 25,
+    "max_paragraph_lines": 3,
+    "inner_monologue_count": 0,
+    "passed": true
+  }
+}

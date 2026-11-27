@@ -1,0 +1,428 @@
+{
+  "generated": "2026-11-27",
+  "upstreams": {
+    "PenglongHuang/chinese-novelist-skill": {
+      "branch": "master"
+    },
+    "tance-mang/chinese-webnovel-skills": {
+      "branch": "main"
+    },
+    "zenstory-ai/oh-story-claudecode": {
+      "branch": "main"
+    },
+    "xiaofeng-928/chinese-longnovel-skill": {
+      "branch": "master"
+    },
+    "chaserr/novel-craft": {
+      "branch": "main"
+    },
+    "MrGeDiao/shuorenhua": {
+      "branch": "main"
+    },
+    "larashero3-dotcom/lieflat-less-ai-tone": {
+      "branch": "main"
+    }
+  },
+  "rules": [
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/SKILL.md",
+      "to": "skills/01-open/PenglongHuang-chinese-novelist-skill/SKILL.md"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/README.md",
+      "to": "skills/01-open/PenglongHuang-chinese-novelist-skill/README.md"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/ROADMAP.md",
+      "to": "skills/01-open/PenglongHuang-chinese-novelist-skill/ROADMAP.md"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/references",
+      "to": "skills/01-open/PenglongHuang-chinese-novelist-skill/references"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/scripts/writing",
+      "to": "skills/01-open/PenglongHuang-chinese-novelist-skill/scripts/writing"
+    },
+    {
+      "from": "zenstory-ai__oh-story-claudecode/skills/story-long-scan",
+      "to": "skills/01-open/zenstory-story-long-scan"
+    },
+    {
+      "from": "zenstory-ai__oh-story-claudecode/skills/story-long-analyze",
+      "to": "skills/01-open/zenstory-story-long-analyze"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/大纲生成提示词.md",
+      "to": "skills/02-outline/xiaofeng-928/prompts/大纲生成提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/分阶段大纲细化提示词.md",
+      "to": "skills/02-outline/xiaofeng-928/prompts/分阶段大纲细化提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/黄金三章微操细纲提示词.md",
+      "to": "skills/02-outline/xiaofeng-928/prompts/黄金三章微操细纲提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/系统阶段规划提示词.md",
+      "to": "skills/02-outline/xiaofeng-928/prompts/系统阶段规划提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/规划窗口准备提示词.md",
+      "to": "skills/02-outline/xiaofeng-928/prompts/规划窗口准备提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/references/细纲整理流程.md",
+      "to": "skills/02-outline/xiaofeng-928/references/细纲整理流程.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/references/开书流程.md",
+      "to": "skills/02-outline/xiaofeng-928/references/开书流程.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-plan",
+      "to": "skills/02-outline/chaserr-novel-plan"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/outline",
+      "to": "skills/02-outline/tance-mang/outline"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/hook",
+      "to": "skills/02-outline/tance-mang/hook"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/shuangdian",
+      "to": "skills/02-outline/tance-mang/shuangdian"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/idea",
+      "to": "skills/02-outline/tance-mang/idea"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/start",
+      "to": "skills/02-outline/tance-mang/start"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/title",
+      "to": "skills/02-outline/tance-mang/title"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/goldfinger",
+      "to": "skills/02-outline/tance-mang/goldfinger"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/spark",
+      "to": "skills/02-outline/tance-mang/spark"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/character",
+      "to": "skills/03-characters/tance-mang/character"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/name",
+      "to": "skills/03-characters/tance-mang/name"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/world",
+      "to": "skills/03-characters/tance-mang/world"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/dialogue",
+      "to": "skills/03-characters/tance-mang/dialogue"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/genre-style",
+      "to": "skills/03-characters/tance-mang/genre-style"
+    },
+    {
+      "from": "chaserr__novel-craft/templates/人物档案",
+      "to": "skills/03-characters/chaserr/templates/人物档案"
+    },
+    {
+      "from": "chaserr__novel-craft/agents/novel-architect.md",
+      "to": "skills/03-characters/chaserr/agents/novel-architect.md"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/references/guides/character-building.md",
+      "to": "skills/03-characters/PenglongHuang/character-building.md"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/references/guides/character-template.md",
+      "to": "skills/03-characters/PenglongHuang/character-template.md"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/references/guides/plot-structures.md",
+      "to": "skills/03-characters/PenglongHuang/plot-structures.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-write",
+      "to": "skills/04-drafting/novel/chaserr-novel-write"
+    },
+    {
+      "from": "zenstory-ai__oh-story-claudecode/skills/story-long-write",
+      "to": "skills/04-drafting/novel/zenstory-story-long-write"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/正文生成提示词.md",
+      "to": "skills/04-drafting/novel/xiaofeng-928/正文生成提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/项目文风规范提示词.md",
+      "to": "skills/04-drafting/novel/xiaofeng-928/项目文风规范提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/范文结构与文风分析提示词.md",
+      "to": "skills/04-drafting/novel/xiaofeng-928/范文结构与文风分析提示词.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/draft",
+      "to": "skills/04-drafting/novel/tance-mang/draft"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/expand",
+      "to": "skills/04-drafting/novel/tance-mang/expand"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/cowrite",
+      "to": "skills/04-drafting/novel/tance-mang/cowrite"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/emotion",
+      "to": "skills/04-drafting/novel/tance-mang/emotion"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/warmth",
+      "to": "skills/04-drafting/novel/tance-mang/warmth"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/annotate",
+      "to": "skills/04-drafting/novel/tance-mang/annotate"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/script",
+      "to": "skills/04-drafting/manju/tance-mang/script"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/script-format.md",
+      "to": "skills/04-drafting/manju/tance-mang/references/script-format.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/manuscript-format.md",
+      "to": "skills/04-drafting/manju/tance-mang/references/manuscript-format.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/pov-guide.md",
+      "to": "skills/04-drafting/manju/tance-mang/references/pov-guide.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-write/reference/01-运镜.md",
+      "to": "skills/04-drafting/manju/chaserr-reference/01-运镜.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-write/reference/05-场景四字诀.md",
+      "to": "skills/04-drafting/manju/chaserr-reference/05-场景四字诀.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-write/reference/08-画面感总则.md",
+      "to": "skills/04-drafting/manju/chaserr-reference/08-画面感总则.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-write/reference/10-情绪控制力.md",
+      "to": "skills/04-drafting/manju/chaserr-reference/10-情绪控制力.md"
+    },
+    {
+      "from": "zenstory-ai__oh-story-claudecode/skills/story",
+      "to": "skills/05-memory/zenstory-story"
+    },
+    {
+      "from": "zenstory-ai__oh-story-claudecode/skills/story-import",
+      "to": "skills/05-memory/zenstory-story-import"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/memory",
+      "to": "skills/05-memory/tance-mang/memory"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/project-memory.md",
+      "to": "skills/05-memory/tance-mang/references/project-memory.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/author-led-workflow.md",
+      "to": "skills/05-memory/tance-mang/references/author-led-workflow.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/references/长篇上下文与一致性.md",
+      "to": "skills/05-memory/xiaofeng-928/长篇上下文与一致性.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/references/状态与总结.md",
+      "to": "skills/05-memory/xiaofeng-928/状态与总结.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/references/项目结构与迁移.md",
+      "to": "skills/05-memory/xiaofeng-928/项目结构与迁移.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/references/规划窗口与防抢跑.md",
+      "to": "skills/05-memory/xiaofeng-928/规划窗口与防抢跑.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/scripts/公共工具.py",
+      "to": "skills/05-memory/xiaofeng-928/scripts/公共工具.py"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/scripts/count_chars.py",
+      "to": "skills/05-memory/xiaofeng-928/scripts/count_chars.py"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-sync",
+      "to": "skills/05-memory/chaserr-novel-sync"
+    },
+    {
+      "from": "chaserr__novel-craft/agents/novel-memory.md",
+      "to": "skills/05-memory/chaserr-novel-sync/novel-memory.md"
+    },
+    {
+      "from": "MrGeDiao__shuorenhua/skills/shuorenhua",
+      "to": "skills/06-de-ai/shuorenhua"
+    },
+    {
+      "from": "MrGeDiao__shuorenhua/AGENTS.md",
+      "to": "skills/06-de-ai/shuorenhua-AGENTS.md"
+    },
+    {
+      "from": "larashero3-dotcom__lieflat-less-ai-tone/SKILL.md",
+      "to": "skills/06-de-ai/lieflat-less-ai-tone/SKILL.md"
+    },
+    {
+      "from": "larashero3-dotcom__lieflat-less-ai-tone/DETECT.md",
+      "to": "skills/06-de-ai/lieflat-less-ai-tone/DETECT.md"
+    },
+    {
+      "from": "larashero3-dotcom__lieflat-less-ai-tone/references",
+      "to": "skills/06-de-ai/lieflat-less-ai-tone/references"
+    },
+    {
+      "from": "larashero3-dotcom__lieflat-less-ai-tone/scripts",
+      "to": "skills/06-de-ai/lieflat-less-ai-tone/scripts"
+    },
+    {
+      "from": "zenstory-ai__oh-story-claudecode/skills/story-deslop",
+      "to": "skills/06-de-ai/zenstory-story-deslop"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/deslop",
+      "to": "skills/06-de-ai/tance-mang/deslop"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/human",
+      "to": "skills/06-de-ai/tance-mang/human"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/anti-ai-checklist.md",
+      "to": "skills/06-de-ai/tance-mang/references/anti-ai-checklist.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/ai-detector.md",
+      "to": "skills/06-de-ai/tance-mang/references/ai-detector.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/human-texture.md",
+      "to": "skills/06-de-ai/tance-mang/references/human-texture.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/sentence-rhythm.md",
+      "to": "skills/06-de-ai/tance-mang/references/sentence-rhythm.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/xiushi-ci.md",
+      "to": "skills/06-de-ai/tance-mang/references/xiushi-ci.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/review",
+      "to": "skills/07-review/tance-mang/review"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/continuity",
+      "to": "skills/07-review/tance-mang/continuity"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/proofread",
+      "to": "skills/07-review/tance-mang/proofread"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/skills/aidetect",
+      "to": "skills/07-review/tance-mang/aidetect"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/continuity-check.md",
+      "to": "skills/07-review/tance-mang/references/continuity-check.md"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references/sensitive-words.md",
+      "to": "skills/07-review/tance-mang/references/sensitive-words.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/novel-review",
+      "to": "skills/07-review/chaserr-novel-review"
+    },
+    {
+      "from": "chaserr__novel-craft/agents/novel-auditor.md",
+      "to": "skills/07-review/chaserr-novel-auditor.md"
+    },
+    {
+      "from": "chaserr__novel-craft/skills/zh-novel-polish",
+      "to": "skills/07-review/chaserr-zh-novel-polish"
+    },
+    {
+      "from": "zenstory-ai__oh-story-claudecode/skills/story-review",
+      "to": "skills/07-review/zenstory-story-review"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/scripts/validate_project.py",
+      "to": "skills/07-review/xiaofeng-928/scripts/validate_project.py"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/scripts/validate_chapter_candidate.py",
+      "to": "skills/07-review/xiaofeng-928/scripts/validate_chapter_candidate.py"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/scripts/原文重合检查.py",
+      "to": "skills/07-review/xiaofeng-928/scripts/原文重合检查.py"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/scripts/文风统计.py",
+      "to": "skills/07-review/xiaofeng-928/scripts/文风统计.py"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/prompts/正文审查与修复提示词.md",
+      "to": "skills/07-review/xiaofeng-928/正文审查与修复提示词.md"
+    },
+    {
+      "from": "xiaofeng-928__chinese-longnovel-skill/evals/evals.json",
+      "to": "skills/07-review/xiaofeng-928/evals/evals.json"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/references",
+      "to": "shared/tance-mang-references"
+    },
+    {
+      "from": "tance-mang__chinese-webnovel-skills/templates",
+      "to": "shared/tance-mang-templates"
+    },
+    {
+      "from": "chaserr__novel-craft/GUIDE.md",
+      "to": "shared/chaserr-novel-craft-GUIDE.md"
+    },
+    {
+      "from": "larashero3-dotcom__lieflat-less-ai-tone/RESEARCH.md",
+      "to": "shared/lieflat-ai-tone-RESEARCH.md"
+    },
+    {
+      "from": "PenglongHuang__chinese-novelist-skill/references/guides",
+      "to": "shared/PenglongHuang-guides"
+    }
+  ]
+}
